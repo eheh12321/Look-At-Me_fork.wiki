@@ -9,4 +9,4 @@
 - API 서버: https://myprojectsite.shop/
 
 ### 기술 스택
-![image](https://user-images.githubusercontent.com/74748851/222634463-40c5307a-2a0f-49c4-98fe-da10729e07f2.png){: width="50%" height="50%"}
+![image](https://user-images.githubusercontent.com/74748851/222634463-40c5307a-2a0f-49c4-98fe-da10729e07f2.png)
