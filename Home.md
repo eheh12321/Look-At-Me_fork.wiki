@@ -9,3 +9,6 @@
 
 ### 기술 스택
 ![image](https://user-images.githubusercontent.com/74748851/222634463-40c5307a-2a0f-49c4-98fe-da10729e07f2.png)
+
+### 시스템 구조도
+![image](https://user-images.githubusercontent.com/74748851/222635177-9a5eff43-cdd0-482c-ac5b-d5297aea292a.png)
